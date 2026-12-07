@@ -1,7 +1,7 @@
 url: https://enok.techfivex.pt/api/inventory-service/actuator/health
 status: up
 code: 200
-responseTime: 1374
-lastUpdated: 2026-12-06T03:39:31.239Z
+responseTime: 453
+lastUpdated: 2026-12-07T03:57:12.253Z
 startTime: 2026-07-17T18:51:04.264Z
 generator: Upptime <https://github.com/upptime/upptime>
