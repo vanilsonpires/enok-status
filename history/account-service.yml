@@ -1,7 +1,7 @@
 url: https://account.techfivex.pt/
-status: up
-code: 200
-responseTime: 2720
-lastUpdated: 2026-12-08T07:58:51.366Z
+status: down
+code: 504
+responseTime: 31221
+lastUpdated: 2026-12-09T05:11:21.831Z
 startTime: 2026-07-17T19:25:59.221Z
 generator: Upptime <https://github.com/upptime/upptime>
