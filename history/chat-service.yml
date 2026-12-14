@@ -1,7 +1,7 @@
 url: https://enok.techfivex.pt/api/chat-service/actuator/health
 status: up
 code: 200
-responseTime: 418
-lastUpdated: 2026-12-13T09:52:37.427Z
+responseTime: 434
+lastUpdated: 2026-12-14T10:23:53.226Z
 startTime: 2026-07-17T18:50:52.252Z
 generator: Upptime <https://github.com/upptime/upptime>
