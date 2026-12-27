@@ -1,7 +1,7 @@
 url: https://enok.techfivex.pt/api/crm-service/actuator/health
-status: up
-code: 200
-responseTime: 959
-lastUpdated: 2026-12-27T02:10:22.888Z
+status: down
+code: 503
+responseTime: 30492
+lastUpdated: 2026-12-27T08:02:31.279Z
 startTime: 2026-07-17T18:50:57.436Z
 generator: Upptime <https://github.com/upptime/upptime>
