@@ -1,7 +1,7 @@
 url: https://enok.techfivex.pt/api/enok-service/actuator/health
 status: down
-code: 503
-responseTime: 31581
-lastUpdated: 2026-12-31T03:21:14.131Z
+code: 0
+responseTime: 0
+lastUpdated: 2027-01-01T04:07:53.526Z
 startTime: 2026-07-17T19:32:57.636Z
 generator: Upptime <https://github.com/upptime/upptime>
